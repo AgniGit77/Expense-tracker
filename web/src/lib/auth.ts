@@ -1,5 +1,4 @@
 import { SignJWT, jwtVerify } from 'jose';
-
 // Ensure a safe default for development, but warn in production
 const secret = process.env.JWT_SECRET || 'super-secret-jwt-key-expense-tracker';
 const encodedKey = new TextEncoder().encode(secret);
